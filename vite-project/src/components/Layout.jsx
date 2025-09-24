@@ -1,9 +1,11 @@
-import Header from './Header'
-import Header2 from './Header2'
-import Article from './Article'
-import Sidebar from './Sidebar'
-import Posts from './Posts'
-import Footer from './Footer'
+import Header from "./Header"
+import Header2 from "./Header2"
+import Article from "./Article"
+import Sidebar from "./Sidebar"
+import Posts from "./Post"
+import Footer from "./Footer"  
+
+
 
 function Layout() {
     return (
